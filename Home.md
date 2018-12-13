@@ -7,7 +7,8 @@ Dafür müsst ihr in die Einstellugnen des Fully Kiosk Browser und diese enstpre
 
 oder in im Browser
 
-
 ![Einstellungen](https://github.com/arteck/iobroker.fullyBrowser/blob/master/doku/web.png)
+
+
 
 
