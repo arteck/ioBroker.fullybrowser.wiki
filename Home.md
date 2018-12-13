@@ -1,0 +1,7 @@
+Welcome to the iobroker.fullyBrowser wiki!
+
+Mir dem Adapter ist es möglich den **Fully Kiosk Browser** in der gekauften Plus-Version zu steuern.
+Dafür müsst ihr in die Einstellugnen des Fully Kiosk Browser und diese enstprechend setzten
+
+
+
