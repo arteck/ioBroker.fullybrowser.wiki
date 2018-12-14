@@ -1,10 +1,15 @@
-mit eine `setState` kann man die einzelnen Commands steuern
+mit einem `setState` kann man die einzelnen Commands steuern
+
+als Beispiel:
+* setState('fullyBrowser.0.192_168_1_211.Commands.screenOff', true);
+
+hiermit wird das Display ausgeschaltet
 
 
-eine Besonderheit hier bietet der **setStringSetting **
+eine Besonderheit hier bietet der `setStringSetting `
 hier kann man laut API unterschiedliche Befehle absetzten
 
 als Beispiel :
 * setState('fullyBrowser.0.xxx_xxx_xxx_xxx.Commands.setStringSetting', '&key=screenBrightness&value=20');
 
-hier mit wir die Displayhelligkeit auf 20% gesetzt
+hiermit wird die Displayhelligkeit auf 20% gesetzt
