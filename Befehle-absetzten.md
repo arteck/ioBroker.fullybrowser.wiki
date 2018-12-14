@@ -1,7 +1,7 @@
 mit einem `setState` kann man die einzelnen Commands steuern
 
 als Beispiel:
-* setState('fullyBrowser.0.192_168_1_211.Commands.screenOff', true);
+* setState('fullyBrowser.0.xxx_xxx_xxx_xxx.Commands.screenOff', true);
 
 hiermit wird das Display ausgeschaltet
 
