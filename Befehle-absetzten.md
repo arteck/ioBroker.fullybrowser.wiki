@@ -16,4 +16,5 @@ hiermit wird die Displayhelligkeit auf 20% gesetzt
 
 die einzelnen Keys können im Fully Browser unter Settings dazugeschaltet werden 
 
+![keys](https://github.com/arteck/iobroker.fullyBrowser/blob/master/doku/keys.png)
 
