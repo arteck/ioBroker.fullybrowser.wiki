@@ -14,7 +14,7 @@ als Beispiel im JacaScript:
 
 oder als String Parameter direkt
 
-![keys](https://github.com/arteck/iobroker.fullyBrowser/blob/master/doku/keys2.png)
+![keys](https://github.com/arteck/iobroker.fullybrowser/blob/master/doku/keys2.png)
 
 
 hier wird die Displayhelligkeit auf 20% gesetzt
