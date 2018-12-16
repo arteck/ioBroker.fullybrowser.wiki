@@ -13,3 +13,7 @@ als Beispiel :
 * setState('fullyBrowser.0.xxx_xxx_xxx_xxx.Commands.setStringSetting', '&key=screenBrightness&value=20');
 
 hiermit wird die Displayhelligkeit auf 20% gesetzt
+
+die einzelnen Keys können im Fully Browser unter Settings dazugeschaltet werden 
+
+
