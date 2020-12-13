@@ -1,6 +1,6 @@
 Welcome to the iobroker.fullyBrowser wiki!
 
-Es empfiehlt sich den Adapter einmal am Tag neu starten 
+_Es empfiehlt sich den Adapter einmal am Tag neu starten _
 
 
 
