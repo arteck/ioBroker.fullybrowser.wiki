@@ -1,5 +1,10 @@
 Welcome to the iobroker.fullyBrowser wiki!
 
+Es empfiehlt sich den Adapter einmal am Tag neu starten 
+
+
+
+
 Mit dem Adapter ist es möglich den **Fully Kiosk Browser** in der gekauften Plus-Version zu steuern.
 Dafür müsst ihr in die Einstellugnen des Fully Kiosk Browser und diese enstprechend setzten
 
