@@ -13,5 +13,5 @@ oder in im Browser
 
 
 
-_Es empfiehlt sich den Adapter einmal am Tag neu starten _
+_Es empfiehlt sich den Adapter einmal am Tag neu starten_
 
