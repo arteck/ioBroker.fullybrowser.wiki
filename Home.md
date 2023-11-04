@@ -12,8 +12,6 @@ oder in im Browser
 
 
 
--   [🇬🇧 English Documentation](./docs/en/README.md)
--   [🇩🇪 Deutsche Dokumentation](./docs/de/README.md)
 
 
 
